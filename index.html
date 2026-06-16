@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Perfect Color Palette</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f9f9f9;
+      color: #222;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+      text-align: center;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: row;
+        justify-content: space-around;
+        text-align: left;
+        padding: 8rem 4rem;
+      }
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero-heading {
+      font-size: 2.5rem;
+      color: #E74C3C;
+      font-weight: 900;
+      margin-bottom: 1rem;
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 2rem;
+      color: #333;
+    }
+
+    .hero-btn {
+      background-color: #E74C3C;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .hero-btn:hover {
+      background-color: #c0392b;
+    }
+
+    .phone {
+      height: 500px;
+      width: 260px;
+      border: #222 solid 6px;
+      border-radius: 25px;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .camera {
+      height: 20px;
+      width: 75px;
+      background-color: #222;
+      border-radius: 20px;
+      margin-top: 10px;
+      margin-bottom: 8px;
+    }
+
+    .primary, .secondary, .accent1, .accent2 {
+      height: 125px;
+      width: 100%;
+    }
+
+    .primary {
+      background-color: #333333;
+      animation: change 20s infinite step-end;
+    }
+
+    .secondary {
+      background-color: #F9F9F9;
+      animation: change1 20s infinite step-end;
+    }
+
+    .accent1 {
+      background-color: #FFD700;
+      animation: change2 20s infinite step-end;
+    }
+
+    .accent2 {
+      background-color: #CCCCCC;
+      animation: change3 20s infinite step-end;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    /* Animations */
+    @keyframes change {
+      0%, 100% { background-color: #0A2463; }
+      10% { background-color: #2C3E50; }
+      20% { background-color: #121212; }
+      30% { background-color: #0B0B15; }
+      40% { background-color: #2C3E50; }
+      50% { background-color: #5D4037; }
+      60% { background-color: #6A89CC; }
+      70% { background-color: #333333; }
+      80% { background-color: #D35400; }
+      90% { background-color: #6A1B9A; }
+    }
+
+    @keyframes change1 {
+      0%, 100% { background-color: #E2F3FD; }
+      10% { background-color: #ECF0F1; }
+      20% { background-color: #1E1E1E; }
+      30% { background-color: #1C1C2C; }
+      40% { background-color: #34495E; }
+      50% { background-color: #8D6E63; }
+      60% { background-color: #82CCDD; }
+      70% { background-color: #555555; }
+      80% { background-color: #E67E22; }
+      90% { background-color: #FFEB3B; }
+    }
+
+    @keyframes change2 {
+      0%, 100% { background-color: #3E92CC; }
+      10% { background-color: #E74C3C; }
+      20% { background-color: #B8860B; }
+      30% { background-color: #FFD700; }
+      40% { background-color: #E74C3C; }
+      50% { background-color: #7CB342; }
+      60% { background-color: #F8C291; }
+      70% { background-color: #FF6B6B; }
+      80% { background-color: #27AE60; }
+      90% { background-color: #00E676; }
+    }
+
+    @keyframes change3 {
+      0%, 100% { background-color: #7D8491; }
+      10% { background-color: #3498DB; }
+      20% { background-color: #5D3A9B; }
+      30% { background-color: #9370DB; }
+      40% { background-color: #3498DB; }
+      50% { background-color: #FFA000; }
+      60% { background-color: #E55039; }
+      70% { background-color: #4ECDC4; }
+      80% { background-color: #2980B9; }
+      90% { background-color: #FFEB3B; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-heading">Discover Your Perfect Color Palette</p>
+      <p class="hero-sub">
+        Craft stunning visuals with curated color combinations made for designers, developers, and creatives.
+      </p>
+      <a href="colorpallete.html" target="_blank"><button class="hero-btn">Explore Now</button></a>
+    </div>
+
+    <div class="phone">
+      <div class="camera"></div>
+      <div class="primary"></div>
+      <div class="secondary"></div>
+      <div class="accent1"></div>
+      <div class="accent2"></div>
+    </div>
+  </section>
+
+</body>
+</html>
